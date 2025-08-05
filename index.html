@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Life Coin - The Memecoin of Life</title>
+  <meta name="description" content="Life Coin - A lifestyle memecoin project for fun and the memeverse.">
+  <meta name="keywords" content="Life Coin, memecoin, crypto, tokenomics, meme crypto">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap" rel="stylesheet"/>
+
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: #f5f5f5;
+      color: #222;
+      margin: 0;
+      padding: 0;
+    }
+
+    .container {
+      padding: 20px;
+      max-width: 800px;
+      margin: auto;
+    }
+
+    header .logo {
+      display: flex;
+      align-items: center;
+    }
+
+    .logo-img img {
+      height: 50px;
+      margin-right: 10px;
+    }
+
+    h1, h2 {
+      color: #ff5e00;
+    }
+
+    a {
+      color: #1da1f2;
+      text-decoration: none;
+      margin-right: 10px;
+    }
+
+    button {
+      background: #ff5e00;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      cursor: pointer;
+      margin-top: 15px;
+    }
+
+    #addressBox {
+      background: #eaeaea;
+      padding: 10px;
+      cursor: pointer;
+      margin: 10px 0;
+    }
+
+    footer {
+      margin-top: 40px;
+      padding-top: 20px;
+      border-top: 1px solid #ddd;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="logo">
+        <div class="logo-img">
+          <img src="logo.jpeg" alt="Life Coin Logo" />
+        </div>
+        <div class="logo-text"><h2>LIFE COIN</h2></div>
+      </div>
+    </header>
+
+    <section id="hero">
+      <h1>LIFE COIN IS HERE</h1>
+      <p>
+        The ultimate <strong>meme experience</strong> that transcends reality. Life Coin isn't just a cryptocurrency – it's a <strong>lifestyle</strong>, a <strong>movement</strong>, and your ticket to the <strong>memeverse</strong>.
+      </p>
+      <div>
+        <a href="https://x.com/AIinlife" target="_blank">Twitter</a> |
+        <a href="https://t.me/ai_in_life_coin1" target="_blank">Telegram</a>
+      </div>
+      <button id="contractBtn">View Contract</button>
+    </section>
+
+    <section id="tokenomics">
+      <h2>Tokenomics</h2>
+      <ul>
+        <li>Total Supply: 1,000,000,000 LIFE</li>
+        <li>5% of transactions burned forever</li>
+        <li>5% redistributed to holders</li>
+        <li>Liquidity locked for 1 year</li>
+      </ul>
+      <div>
+        <h3>Contract Address</h3>
+        <p id="addressBox">0x0000000000000000000000000000000000000000</p>
+        <small>Click to copy</small>
+      </div>
+    </section>
+
+    <footer>
+      <p><strong>Disclaimer:</strong> Life Coin is a meme coin for entertainment purposes only.</p>
+      <p>© 2023 Life Coin</p>
+    </footer>
+  </div>
+
+  <script>
+    const contractBtn = document.getElementById('contractBtn');
+    const addressBox = document.getElementById('addressBox');
+
+    contractBtn.addEventListener('click', function () {
+      document.getElementById('tokenomics').scrollIntoView({ behavior: 'smooth' });
+    });
+
+    addressBox.addEventListener('click', function () {
+      const textarea = document.createElement('textarea');
+      textarea.value = addressBox.textContent.trim();
+      document.body.appendChild(textarea);
+      textarea.select();
+      document.execCommand('copy');
+      document.body.removeChild(textarea);
+      alert("Copied to clipboard!");
+    });
+  </script>
+</body>
+</html>
